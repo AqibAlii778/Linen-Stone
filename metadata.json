@@ -1,0 +1,6 @@
+{
+  "name": "Linen & Stone",
+  "description": "Fresh flavours, served with warmth — fine dining in Islamabad with seasonal menu browsing, gallery, location map, and WhatsApp ordering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
